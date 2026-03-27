@@ -17,7 +17,7 @@ jobs:
   # ── JOB 1: PREPARE ──────────────────────────────────────────────────────────
   prepare:
     name: "Prepare"
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux]
     outputs:
       short_sha:   ${{ steps.meta.outputs.short_sha }}
       run_date:    ${{ steps.meta.outputs.run_date }}
